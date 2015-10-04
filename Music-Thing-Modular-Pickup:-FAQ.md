@@ -10,6 +10,7 @@ This is a module for experimentation; some of the things you might like to try:
 - **Motors** 
 - **Music Boxes**  
 - **Ballbearings** I haven't tried this, but I wonder if a petri dish of small ballbearings would sound interesting 
+- **Watches** The ticking of a watch is clearly audible. The pickup is a big magnet, so don't try it with a vintage gold watch. Read this first: [Watches and magnetism](http://watchguru.typepad.com/complications/2008/03/magnets-and-wat.html).  
  
 
 ##What pickups do I want?  
