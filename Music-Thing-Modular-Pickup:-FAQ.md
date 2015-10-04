@@ -8,7 +8,8 @@ This is a module for experimentation; some of the things you might like to try:
 - **Cheap digital electronics** usually sound interesting; I have a cheap bluetooth mouse with flashing multicolour LEDs that sounds incredible. Analog electronics are usually less interesting - it's the audio-rate modulation from microcontrollers that is audible.  
 - **Tuning Forks** should stimulate the pickup nicely. The RCA Mark 1 Synthesiser had fixed oscillators built around a tuning fork in a feedback loop. You can buy sets of chromatic tuning forks on Amazon for widely differing prices - some are used in some kind of alternative therapy, and cost a fortune.  
 - **Motors** 
-- **Music Boxes**  
+- **Music Boxes** 
+- **Nails** The Clean output is DC-coupled, so can be used for slow LFO-type movements, not just audio. Connect the output to an oscillator's CV input, then wave an iron nail over the pickup to get mini-Theremin effects.  
 - **Ballbearings** I haven't tried this, but I wonder if a petri dish of small ballbearings would sound interesting 
 - **Watches** The ticking of a watch is clearly audible. The pickup is a big magnet, so don't try it with a vintage gold watch. Read this first: [Watches and magnetism](http://watchguru.typepad.com/complications/2008/03/magnets-and-wat.html).  
  
