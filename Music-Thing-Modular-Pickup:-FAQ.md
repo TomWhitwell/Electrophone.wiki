@@ -13,7 +13,8 @@ This is a module for experimentation; some of the things you might like to try (
 - **Nails** The Clean output is DC-coupled, so can be used for slow LFO-type movements, not just audio. Connect the output to an oscillator's CV input, then wave an iron nail over the pickup to get mini-Theremin effects. Remember, the pickup can only pickup movement, not static positions.  The Fuzz output is AC coupled.   
 - **Ballbearings** I haven't tried this, but I wonder if a petri dish of small ballbearings would sound interesting 
 - **Watches** The ticking of a watch is clearly audible. The pickup is a big magnet, so don't try it with a vintage gold watch. Read this first: [Watches and magnetism](http://watchguru.typepad.com/complications/2008/03/magnets-and-wat.html).  
- 
+- **Piano Strings** You'll need an external pickup for this, but [David Behrman's Wave Train](http://www.pointofdeparture.org/PoD41/PoD41BookCooks_Lucier.html) uses guitar pickups to amplify strings in a grand piano, feeding speakers in a huge feedback loop.  
+  
 
 ##What pickups do I want?  
 The module should fit standard Stratocaster-style single coil pickups. The cheapest pickups seem to have big magnets on the back, and the module is designed to be deep enough to fit these. Nicer pickups will fit even better.  
