@@ -10,7 +10,7 @@ This is a module for experimentation; some of the things you might like to try:
 - **Springs** British composer [Hugh Davies](https://en.wikipedia.org/wiki/Hugh_Davies_(composer)) wrote a chapter for [Electronic Music for Schools](http://found0bjects.blogspot.co.uk/2013/01/electronic-music-for-schools.html) called 'Making and performing simple electroacoustic instruments' which talks in great detail about uses for contact mics and magnetic pickups. He talks about springs, metal rods and old-fashioned egg-slicers. [Here's the full text](https://github.com/TomWhitwell/Pickup/blob/master/Collateral/HughDaviesMakingAndPerformingSimpleElectroacousticInsttruments.pdf).    
 - **Motors** 
 - **Music Boxes** 
-- **Nails** The Clean output is DC-coupled, so can be used for slow LFO-type movements, not just audio. Connect the output to an oscillator's CV input, then wave an iron nail over the pickup to get mini-Theremin effects.  
+- **Nails** The Clean output is DC-coupled, so can be used for slow LFO-type movements, not just audio. Connect the output to an oscillator's CV input, then wave an iron nail over the pickup to get mini-Theremin effects. Remember, the pickup can only pickup movement, not static positions.  The Fuzz output is AC coupled.   
 - **Ballbearings** I haven't tried this, but I wonder if a petri dish of small ballbearings would sound interesting 
 - **Watches** The ticking of a watch is clearly audible. The pickup is a big magnet, so don't try it with a vintage gold watch. Read this first: [Watches and magnetism](http://watchguru.typepad.com/complications/2008/03/magnets-and-wat.html).  
  
